@@ -1,0 +1,32 @@
+oceanbasev10reader/doc/oceanbasev10reader.md
+  h_ace790e221e2f9 179
+oceanbasev10reader/src/main/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/ext/ObReaderKey.java
+  h_ace790e221e2f9 16-18
+oceanbasev10reader/src/main/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/ext/ReaderTask.java
+  h_ace790e221e2f9 118,247-250,254
+oceanbasev10reader/src/main/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/ObReaderSplitUtil.java
+  h_ace790e221e2f9 10,43
+oceanbasev10reader/src/main/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/ObReaderUtils.java
+  h_ace790e221e2f9 756-759,768,770,772,775,777,779,781
+oceanbasev10reader/src/main/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/ObSingleTableSplitUtil.java
+  h_ace790e221e2f9 5,28,43,46,76,78-84,99-100,102-105
+oceanbasev10reader/src/main/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/TaskContext.java
+  h_ace790e221e2f9 4,17,98-106
+oceanbasev10reader/src/test/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/ObSingleTableSplitUtilTest.java
+  h_ace790e221e2f9 1-187
+oceanbasev10reader/src/test/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/ObStringSplitDatabaseTest.java
+  h_ace790e221e2f9 1-284
+oceanbasev10reader/src/test/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/ReaderTaskBindingTest.java
+  h_ace790e221e2f9 1-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1641d30ca9d4aa839bba23c6317204e69d61dd51",
+  "prompts": {},
+  "humans": {
+    "h_ace790e221e2f9": {
+      "author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  }
+}
