@@ -1,0 +1,26 @@
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/ext/ServerConnectInfo.java
+  s_24c3759aa48a71::t_de747da3265ab2 13,33,42,86,104-107,130-133,136,139,150,154
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/task/ConcurrentTableWriterTask.java
+  s_24c3759aa48a71::t_de747da3265ab2 114,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2a94fd6e4f41513e54912725c47d66360858015d",
+  "prompts": {},
+  "sessions": {
+    "s_24c3759aa48a71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de58-8177-75a2-bab3-0599b4ed51af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7a52f67c2cb4ee": 1,
+    "t_de747da3265ab2": 1,
+    "t_e1b244b8550713": 1
+  }
+}
