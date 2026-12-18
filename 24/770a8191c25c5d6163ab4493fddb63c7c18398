@@ -1,0 +1,44 @@
+oceanbasev10writer/doc/oceanbasev10writer.md
+  s_24c3759aa48a71::t_41dfb2a4ed0615 180
+  s_24c3759aa48a71::t_91613e7e54b839 164-179,181-185,193,223,238-239
+  s_24c3759aa48a71::t_f4884fd8bd79a7 339,346
+  s_24c3759aa48a71::t_2a63df2681da02 240-241
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/ext/ServerConnectInfo.java
+  s_24c3759aa48a71::t_b17a80b4494558 148
+  s_24c3759aa48a71::t_2eef39a2b23283 5-8,16-17,61-63,66-71,101-103,119-123,126,128-129,136,139-140,143-144,146-147
+  s_24c3759aa48a71::t_34250c4dfc8076 32,124-125,127,130-135,137-138,141-142,145
+  s_24c3759aa48a71::t_a88f33eb6387f4 54,64-65,76
+  s_24c3759aa48a71::t_10218d6e5ac12f 33
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/task/ConcurrentTableWriterTask.java
+  s_24c3759aa48a71::t_2eef39a2b23283 113-114,116,118-119,121-124
+  s_24c3759aa48a71::t_34250c4dfc8076 115,117
+  s_24c3759aa48a71::t_15f280a289dcfa 120
+oceanbasev10reader/doc/oceanbasev10reader.md
+  s_24c3759aa48a71::t_91613e7e54b839 149-169,177,213,265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "24770a8191c25c5d6163ab4493fddb63c7c18398",
+  "prompts": {},
+  "sessions": {
+    "s_24c3759aa48a71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de58-8177-75a2-bab3-0599b4ed51af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_15f280a289dcfa": 6,
+    "t_18c653d12947d2": 5,
+    "t_2eef39a2b23283": 28,
+    "t_34250c4dfc8076": 7,
+    "t_41dfb2a4ed0615": 8,
+    "t_91613e7e54b839": 28,
+    "t_e2f081769c9ac4": 32,
+    "t_f83c7384719324": 6
+  }
+}
