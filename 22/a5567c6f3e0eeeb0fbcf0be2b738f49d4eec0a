@@ -1,0 +1,34 @@
+oceanbasev10reader/doc/oceanbasev10reader.md
+  s_24c3759aa48a71::t_39231c225723be 149-157,160-169,177,269
+  s_24c3759aa48a71::t_6e652305e8093e 158-159,217
+oceanbasev10writer/doc/oceanbasev10writer.md
+  s_24c3759aa48a71::t_39231c225723be 164-171,174-181,184-187,195,240-241
+  s_24c3759aa48a71::t_6e652305e8093e 172-173,182-183,225
+  s_24c3759aa48a71::t_d795184fb7c65e 242-243
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/task/ConcurrentTableWriterTask.java
+  s_24c3759aa48a71::t_39231c225723be 116-127
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/ext/ServerConnectInfo.java
+  s_24c3759aa48a71::t_39231c225723be 5-8,13,17-18,33-35,42,57,64-74,79,86,103-104,107-110,126-158
+  s_24c3759aa48a71::t_de308bd00135ef 159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "22a5567c6f3e0eeeb0fbcf0be2b738f49d4eec0a",
+  "prompts": {},
+  "sessions": {
+    "s_24c3759aa48a71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de58-8177-75a2-bab3-0599b4ed51af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_39231c225723be": 7,
+    "t_6e652305e8093e": 7,
+    "t_c3dec8c9c95270": 7
+  }
+}
