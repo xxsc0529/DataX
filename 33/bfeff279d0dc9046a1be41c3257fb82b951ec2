@@ -1,0 +1,14 @@
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/ext/ServerConnectInfo.java
+  h_ace790e221e2f9 57,79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "33bfeff279d0dc9046a1be41c3257fb82b951ec2",
+  "prompts": {},
+  "humans": {
+    "h_ace790e221e2f9": {
+      "author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  }
+}
