@@ -1,5 +1,9 @@
 common/src/main/java/com/alibaba/datax/common/util/RangeSplitUtil.java
   s_24c3759aa48a71::t_ba581821508be3 3,17,20-29,32,37-38
+  s_24c3759aa48a71::t_c06c23a9976e73 3,20-29,37-38
+  s_24c3759aa48a71::t_44a180ec7afe68 17,32
+common/src/test/java/com/alibaba/datax/common/util/RangeSplitUtilTest.java
+  s_24c3759aa48a71::t_41843030245643 1-2,5,7-10,11,16,21,23,33,34-36,43-45,52-54,64-66,84-86,127,168-169
 ---
 {
   "schema_version": "authorship/3.0.0",
