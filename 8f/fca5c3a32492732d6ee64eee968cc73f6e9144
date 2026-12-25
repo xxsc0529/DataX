@@ -1,0 +1,57 @@
+oceanbasev10writer/doc/oceanbasev10writer.md
+  s_24c3759aa48a71::t_41dfb2a4ed0615 180
+  s_24c3759aa48a71::t_91613e7e54b839 164-169,170-171,174-179,181,184-187,195,240-241
+  s_24c3759aa48a71::t_2a63df2681da02 242-243
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/ext/ServerConnectInfo.java
+  s_24c3759aa48a71::t_b17a80b4494558 157
+  s_24c3759aa48a71::t_2eef39a2b23283 5-8,17-18,66-67,70-75,124-127,132,135,138,145,149,153,155-156
+  s_24c3759aa48a71::t_34250c4dfc8076 34,133,136,139-144,146-147,150-151,154
+  s_24c3759aa48a71::t_a88f33eb6387f4 68-69
+  s_24c3759aa48a71::t_10218d6e5ac12f 35
+  s_24c3759aa48a71::t_de747da3265ab2 13,33,87,105-108,128-131,134,137,148,152
+  h_ace790e221e2f9 57,80
+  s_24c3759aa48a71::t_6c5228ece1c8f4 42,64-65
+oceanbasev10writer/src/main/java/com/alibaba/datax/plugin/writer/oceanbasev10writer/task/ConcurrentTableWriterTask.java
+  s_24c3759aa48a71::t_2eef39a2b23283 116,119,121-122,124-127
+  s_24c3759aa48a71::t_34250c4dfc8076 118,120
+  s_24c3759aa48a71::t_de747da3265ab2 117,123
+oceanbasev10reader/doc/oceanbasev10reader.md
+  s_24c3759aa48a71::t_91613e7e54b839 149-154,155-157,160-169,177,269
+common/src/main/java/com/alibaba/datax/common/util/RangeSplitUtil.java
+  s_24c3759aa48a71::t_ba581821508be3 3,17,20-29,32,37-38
+  s_24c3759aa48a71::t_c06c23a9976e73 3,20-29,37-38
+  s_24c3759aa48a71::t_44a180ec7afe68 17,32
+common/src/test/java/com/alibaba/datax/common/util/RangeSplitUtilTest.java
+  s_24c3759aa48a71::t_41843030245643 1-2,5,7-10,11,16,21,23,33,34-36,43-45,52-54,64-66,84-86,127,168-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8ffca5c3a32492732d6ee64eee968cc73f6e9144",
+  "prompts": {},
+  "humans": {
+    "h_ace790e221e2f9": {
+      "author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "sessions": {
+    "s_24c3759aa48a71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de58-8177-75a2-bab3-0599b4ed51af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_15f280a289dcfa": 6,
+    "t_18c653d12947d2": 5,
+    "t_2eef39a2b23283": 28,
+    "t_34250c4dfc8076": 7,
+    "t_41dfb2a4ed0615": 8,
+    "t_91613e7e54b839": 28,
+    "t_e2f081769c9ac4": 32,
+    "t_f83c7384719324": 6
+  }
+}
