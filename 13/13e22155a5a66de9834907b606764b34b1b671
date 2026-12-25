@@ -1,0 +1,30 @@
+oceanbasev10reader/src/test/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/ObStringSplitDatabaseTest.java
+  s_24c3759aa48a71::t_05a27d078c2cb0 134-176
+common/src/test/java/com/alibaba/datax/common/util/RangeSplitUtilTest.java
+  s_24c3759aa48a71::t_41843030245643 1-99
+oceanbasev10reader/src/test/java/com/alibaba/datax/plugin/reader/oceanbasev10reader/util/ObSingleTableSplitUtilTest.java
+  s_24c3759aa48a71::t_41843030245643 57-74
+  s_24c3759aa48a71::t_6eb14ac28c6546 56
+common/src/main/java/com/alibaba/datax/common/util/RangeSplitUtil.java
+  s_24c3759aa48a71::t_c06c23a9976e73 3,18-27,35-36
+  s_24c3759aa48a71::t_44a180ec7afe68 15,30
+common/src/test/java/com/alibaba/datax/common/util/AsciiStringRangeDatabaseTest.java
+  s_24c3759aa48a71::t_84fef7de9bd1e8 1-17,19-124,132-134,136-137
+  s_24c3759aa48a71::t_0c6c128f1b24b9 18,125-131,135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1313e22155a5a66de9834907b606764b34b1b671",
+  "prompts": {},
+  "sessions": {
+    "s_24c3759aa48a71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de58-8177-75a2-bab3-0599b4ed51af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  }
+}
